@@ -66,9 +66,10 @@ def test_visible_body_text_contains_hello_space_orbytl():
 
 
 def test_visible_body_text_normalised_is_hello_orbytl():
+    # Updated for KAN-13: the 'Sign in' button now follows the greeting.
     _, p = parse()
     normalised = " ".join("".join(p.visible_body).split())
-    assert normalised == "Hello ORBYTL", repr(normalised)
+    assert normalised == "Hello ORBYTL Sign in", repr(normalised)
 
 
 def test_company_name_is_uppercase_and_follows_greeting():
